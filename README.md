@@ -12,7 +12,7 @@ One line about the worst superpower to have: my superpower — knowing what ever
 node main.ts
 ```
 
-Writes the line to `/output/entry.txt` (116 characters, one line, deterministic).
+Writes the line to `/output/entry.txt` (117 characters, one line, deterministic).
 
 ---
 
